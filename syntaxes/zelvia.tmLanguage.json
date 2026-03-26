@@ -1,0 +1,38 @@
+{
+    "name": "Zelvia",
+    "scopeName": "source.zv",
+    "fileTypes": [".zv"],
+    "patterns": [
+        {
+            "name": "comment.line.number-sign.zv",
+            "match": "#.*$"
+        },
+        {
+            "name": "keyword.control.zv",
+            "match": "\\b(game|entity|scene|on|spawn|destroy)\\b"
+        },
+        {
+            "name": "string.quoted.double.zv",
+            "begin": "\"",
+            "end": "\"",
+            "patterns": [
+                {
+                    "name": "constant.character.escape.zv",
+                    "match": "\\\\."
+                }
+            ]
+        },
+        {
+            "name": "constant.numeric.zv",
+            "match": "\\b[0-9]+\\b"
+        },
+        {
+            "name": "entity.name.type.zv",
+            "match": "\\b[A-Z][a-zA-Z0-9_]*\\b"
+        },
+        {
+            "name": "variable.other.zv",
+            "match": "\\b[a-z][a-zA-Z0-9_]*\\b"
+        }
+    ]
+}

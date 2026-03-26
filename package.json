@@ -1,0 +1,37 @@
+{
+    "name": "zelvia-language",
+    "displayName": "Zelvia Game Language",
+    "description": "Language support for Zelvia - Python-powered game development",
+    "version": "0.1.0",
+    "publisher": "zelvia",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Programming Languages",
+        "Snippets"
+    ],
+    "contributes": {
+        "languages": [
+            {
+                "id": "zelvia",
+                "aliases": ["Zelvia", "zelvia"],
+                "extensions": [".zv"],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "zelvia",
+                "scopeName": "source.zv",
+                "path": "./syntaxes/zelvia.tmLanguage.json"
+            }
+        ],
+        "snippets": [
+            {
+                "language": "zelvia",
+                "path": "./snippets/zelvia.json"
+            }
+        ]
+    }
+}

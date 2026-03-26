@@ -1,0 +1,43 @@
+{
+    "Game Block": {
+        "prefix": "game",
+        "body": [
+            "game {",
+            "    title: \"${1:My Game}\",",
+            "    window: ${2:800}x${3:600},",
+            "    fps: ${4:60}",
+            "}"
+        ],
+        "description": "Create a game configuration block"
+    },
+    "Entity": {
+        "prefix": "entity",
+        "body": [
+            "entity ${1:Player} {",
+            "    x: ${2:0},",
+            "    y: ${3:0},",
+            "    ",
+            "    on key_pressed(${4:key}) {",
+            "        if ${4:key} == \"left\" {",
+            "            x = x - 5",
+            "        }",
+            "        if ${4:key} == \"right\" {",
+            "            x = x + 5",
+            "        }",
+            "    }",
+            "}"
+        ],
+        "description": "Create a game entity"
+    },
+    "Key Handler": {
+        "prefix": "onkey",
+        "body": [
+            "on key_pressed(${1:key}) {",
+            "    if ${1:key} == \"${2:left}\" {",
+            "        $0",
+            "    }",
+            "}"
+        ],
+        "description": "Create a keyboard event handler"
+    }
+}
